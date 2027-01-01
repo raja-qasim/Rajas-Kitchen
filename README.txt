@@ -43,7 +43,7 @@ This project was created to practice frontend web development and improve my HTM
 
 ## Note
 
-This is a frontend-only project. Booking and contact forms are for demonstration purposes.
+This is a frontend-only project. Booking and contact forms are for demonstration purposes!
 
 ## Author
 
